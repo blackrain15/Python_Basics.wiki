@@ -4,7 +4,7 @@ Cargo details like weight, height, dimensions are often vital when loading them 
 Write a program that will get a list of cargos with their weights from the User and display ‘n’ Cargos that weighs the most. Read inputs from the file and display the output in the console.
 
  
-**Note :** read from the file readlines.txt <BR>
+**Note :** Create a new text file as per the given format and read from the file <BR>
 
 
 **Input File Format :**<BR>
