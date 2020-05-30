@@ -32,6 +32,7 @@ The project intends to offer some basic coding challenges for Python along with 
 ### **File Handling :** 
 * Sample Problem 1
 * Sample Problem 2
+* Sample Problem 3
 
 ### **Functions :** 
 * Sample Problem 1
