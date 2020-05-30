@@ -8,6 +8,10 @@ The project intends to offer some basic coding challenges for Python along with 
 * Sample Problem 1
 * Sample Problem 2
 
+### **Looping :** 
+* Sample Problem 1
+* Sample Problem 2
+
 ### **Lists :**  
 * Sample Problem 1
 * Sample Problem 2
