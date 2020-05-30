@@ -1,18 +1,20 @@
-The Gocargo carriers team has come up with a POS (Point of Sale) machine to help their customer in identifying the type of container to which a cargo belongs to.
+The Gocargo carriers team has come up with a POS (Point of Sale) machine to help their customer in identifying the type of container to which a cargo belongs to.<BR>
 
-Given the cargo price, write a program to print the container type.
-Cargo price – Container type chart
-* 0-1000: Saver
-* 1001-10000 : Economy
-* Above 10000: Flexi
+Given the cargo price, write a program to print the container type.<BR>
+Cargo price – Container type chart<BR>
+* 0-1000: Saver<BR>
+* 1001-10000 : Economy<BR>
+* Above 10000: Flexi<BR>
 
-**Input Format :**
-            Input consists of an integer, which corresponds to the price of the cargo.
+**Input Format :**<BR>
+            Input consists of an integer, which corresponds to the price of the cargo.<BR>
 
-**Output Format :**
-            Output is a string, which corresponds to the type of the container ("Saver", "Economy", "Flexi").
+**Output Format :**<BR>
+            Output is a string, which corresponds to the type of the container ("Saver", "Economy", "Flexi").<BR>
 
-**Sample Input:**
-40
-**Sample Output:**
-Saver
+**Sample Input:**<BR>
+40<BR>
+**Sample Output:**<BR>
+Saver <BR>
+
+Reference: https://www.chegg.com/homework-help/questions-and-answers/identify-container-type-code-python-gocargo-carriers-team-come-pos-point-sale-machine-help-q43002714
