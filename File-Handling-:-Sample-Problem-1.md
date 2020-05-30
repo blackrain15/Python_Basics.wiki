@@ -18,7 +18,7 @@ Refer sample input and output for formatting specifications.
 
 **Sample Input :** <BR>
 No Input.
-Read the content from file (file name) : file_in.txt.  The file is already been available in the platform
+Read the content from file (file name) : file_in.txt Note: The file to be created by the user before running the program.
 
 **Sample Output :** <BR>
 In output file, the content will be copied.
@@ -32,4 +32,3 @@ Plank - 55 <BR>
 Slipsheet - 75 <BR>
 Jerrican - 950 <BR>
 Girder - 100
-
