@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="YAgJgLxlWixAwNvuqnC0H0asSDY2OOZQJklFyACM5t0" />
+
 The project intends to offer some basic coding challenges for Python along with the solutions. The coding challenges span across a wide spectrum of Python as a programming language - including variables, control structures, loops, Lists, Tuples and Files handling.
 
 ### **Variables & Operators :** 
