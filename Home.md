@@ -39,3 +39,9 @@ The project intends to offer some basic coding challenges for Python along with 
 ### **Functions :** 
 * [Sample Problem 1](https://github.com/blackrain15/Python_Basics/wiki/Function-:-Sample-Problem-1)
 * [Sample Problem 2](https://github.com/blackrain15/Python_Basics/wiki/Function-:-Sample-Problem-2)
+
+
+***
+
+The solutions to the above listed sample problems can be referred from the code repo mentioned below:
+* [Solutions](https://github.com/blackrain15/Python_Basics-:-Solutions)
